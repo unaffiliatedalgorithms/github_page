@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Unaffiliated Algorithms — Projects</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <meta name="description" content="Brief overview of my GitHub projects, organized by category." />
+  <style>
+    /* Optional niceties; safe even if you keep your existing CSS */
+    html { scroll-behavior: smooth; }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 0 1rem; }
+    .site-nav a { margin-right: .8rem; }
+    .category + .category { margin-top: 3rem; }
+    .project-list { list-style: none; padding: 0; display: grid; gap: 1rem; }
+    @media (min-width: 700px) { .project-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .project-card { border: 1px solid #e5e7eb; border-radius: .75rem; padding: 1rem; }
+    .project-title { margin: 0 0 .25rem; font-size: 1.05rem; }
+    .project-meta { color: #6b7280; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="site-title"><a href="./" id="site-title">Unaffiliated Algorithms</a></h1>
+      <p class="site-subtitle" id="site-subtitle">A quick overview of my GitHub projects</p>
+      <nav class="site-nav" id="site-nav" aria-label="Project categories">
+        <!-- built by app.js -->
+      </nav>
+    </div>
+  </header>  <main class="wrap" id="content">
+    <!-- categories + projects are injected here by app.js -->
+    <noscript>
+      <p>This site needs JavaScript enabled to render the project list.</p>
+    </noscript>
+  </main>  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> <span id="footer-name">Unaffiliated Algorithms</span> • <a id="footer-github" href="https://github.com/unaffiliatedalgorithms">GitHub</a></p>
+    </div>
+  </footer>  <script type="module" src="assets/app.js"></script></body>
+</html>

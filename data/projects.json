@@ -1,0 +1,184 @@
+{
+  "site": {
+    "title": "Unaffiliated Algorithms — Projects",
+    "name": "Unaffiliated Algorithms",
+    "homeHref": "./",
+    "subtitle": "A quick overview of UA's GitHub projects",
+    "github": "https://github.com/unaffiliatedalgorithms"
+  },
+  "categories": [
+    { "id": "visualizers", "title": "Simple Visualizers (JS)" },
+    { "id": "prompts", "title": "LLM Prompt Frameworks" },
+    { "id": "llm_tools", "title": "Experimental LLM Tools (Pytorch)" }
+  ],
+  "projects": [
+    {
+      "title": "Assembly Emulator+Visualizer",
+      "slug": "assembly",
+      "category": "visualizers",
+      "blurb": "A portable Assembly Emulator and Visualizer (WIP)",
+      "localPath": "https://github.com/unaffiliatedalgorithms/AssemblySimulator",
+      "links": [
+        {
+          "label": "Javascript Gitpage",
+          "url": "https://unaffiliatedalgorithms.github.io/AssemblySimulator/index.html",
+          "type": "demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unaffiliatedalgorithms/AssemblySimulator",
+          "type": "code"
+        }
+      ],
+      "meta": ["Language: JavaScript"]
+    },
+
+    {
+      "title": "Conway's Game of Life",
+      "slug": "game-of-life",
+      "category": "visualizers",
+      "blurb": "A lightweight Javascript implemention of Conway's Game of Life.",
+      "localPath": "https://github.com/unaffiliatedalgorithms/Game_of_Life",
+      "links": [
+        {
+          "label": "Javascript Gitpage",
+          "url": "https://unaffiliatedalgorithms.github.io/Game_of_Life/Game_of_Life.html",
+          "type": "demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unaffiliatedalgorithms/Game_of_Life",
+          "type": "code"
+        }
+      ],
+      "meta": ["Language: JavaScript"]
+    },
+
+    {
+      "title": "Mandelbrot Plotter",
+      "slug": "mandelbrot",
+      "category": "visualizers",
+      "blurb": "A Visualizer for the Mandelbrot Set",
+      "localPath": "https://github.com/unaffiliatedalgorithms/Mandelbrot",
+      "links": [
+        {
+          "label": "Javascript Gitpage",
+          "url": "https://unaffiliatedalgorithms.github.io/Mandelbrot/Mandelbrot.html",
+          "type": "demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unaffiliatedalgorithms/Mandelbrot",
+          "type": "code"
+        }
+      ],
+      "meta": ["Language: JavaScript"]
+    },
+
+    {
+      "title": "Maze Generator",
+      "slug": "maze",
+      "category": "visualizers",
+      "blurb": "A simple Maze generator using Prim's algorithm",
+      "localPath": "https://github.com/unaffiliatedalgorithms/Maze",
+      "links": [
+        {
+          "label": "Javascript Gitpage",
+          "url": "https://unaffiliatedalgorithms.github.io/Maze/Maze.html",
+          "type": "demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unaffiliatedalgorithms/Maze",
+          "type": "code"
+        }
+      ],
+      "meta": { "Language": "Javascript" }
+    },
+
+    {
+      "title": "N-Body Gravity",
+      "slug": "gravity",
+      "category": "visualizers",
+      "blurb": "A lightweight Javascript n-body gravity simulator",
+      "localPath": "https://github.com/unaffiliatedalgorithms/Gravity",
+      "links": [
+        {
+          "label": "Javascript Gitpage",
+          "url": "https://unaffiliatedalgorithms.github.io/Gravity/Gravity.html",
+          "type": "demo"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unaffiliatedalgorithms/Gravity",
+          "type": "code"
+        }
+      ],
+      "meta": ["Language: JavaScript"]
+    },
+
+    {
+      "title": "Novel AI",
+      "slug": "novel-ai",
+      "category": "llm_tools",
+      "blurb": "A local LLM-based Novel writer which uses recursive queries to generate background texts (WIP)",
+      "localPath": "https://github.com/unaffiliatedalgorithms/NovelAI",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unaffiliatedalgorithms/NovelAI",
+          "type": "code"
+        }
+      ],
+      "meta": { "Language": "Python" }
+    },
+
+    {
+      "title": "GPT Narrator",
+      "slug": "gpt_narrator",
+      "category": "prompts",
+      "blurb": "An auto-continue prompt framework to automatically generate multipage story texts",
+      "localPath": "https://github.com/unaffiliatedalgorithms/GPT_Narrator",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unaffiliatedalgorithms/GPT_Narrator",
+          "type": "code"
+        }
+      ],
+      "meta": { "Language": "LLM-Prompts" }
+    },
+
+    {
+      "title": "THAL",
+      "slug": "thal",
+      "category": "prompts",
+      "blurb": "A self-stabilizing philosophical reflection assistent",
+      "localPath": "https://github.com/unaffiliatedalgorithms/THAL",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unaffiliatedalgorithms/THAL",
+          "type": "code"
+        }
+      ],
+      "meta": { "Language": "LLM-Prompts" }
+    },
+
+    {
+      "title": "PromptBootstraps",
+      "slug": "prompt-bootstraps",
+      "category": "prompts",
+      "blurb": "Prompt frameworks for public analysis of policies in and anti-biasing of large-scale, commercial LLMs",
+      "localPath": "https://github.com/unaffiliatedalgorithms/PromptBootstraps",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/unaffiliatedalgorithms/PromptBootstraps",
+          "type": "code"
+        }
+      ],
+      "meta": { "Language": "LLM-Prompts" }
+    }
+  ]
+}

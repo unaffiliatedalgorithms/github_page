@@ -1,0 +1,203 @@
+/* ---------- THEME VARIABLES ----------
+   Change only these to re-theme quickly.
+   Use em units for scalable spacing/typography. */
+:root {
+    /* Base scale */
+    --base-font-size: 1em; /* browser default ~16px */
+    --scale-step: 1.125; /* modular scale ratio */
+
+    /* Colors (light) */
+    --bg: #ffffff;
+    --text: #1c1c1c;
+    --muted: #5a5a5a;
+    --accent: #3a6cf4;
+    --border: #e5e7eb;
+    --card: #fafafa;
+
+    /* Colors (dark) */
+    --bg-dark: #0f1115;
+    --text-dark: #e5e7eb;
+    --muted-dark: #a1a1aa;
+    --accent-dark: #7aa2ff;
+    --border-dark: #23262d;
+    --card-dark: #151823;
+
+    /* Layout */
+    --wrap-max: 50em; /* ~800px at 16px base */
+    --gutter: 1.25em;
+    --radius: 0.75em;
+    --shadow: 0 0.2em 0.6em rgba(0, 0, 0, 0.06);
+
+    /* Typography scale */
+    --fs-1: calc(var(--base-font-size) * 1); /* body */
+    --fs-2: calc(var(--fs-1) * var(--scale-step)); /* small title */
+    --fs-3: calc(var(--fs-2) * var(--scale-step)); /* h2 */
+    --fs-4: calc(var(--fs-3) * var(--scale-step)); /* h1 */
+    --fs-0: calc(var(--fs-1) / var(--scale-step)); /* small text */
+}
+
+/* Auto dark mode using variables */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: var(--bg-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --accent: var(--accent-dark);
+        --border: var(--border-dark);
+        --card: var(--card-dark);
+    }
+}
+
+/* ---------- GLOBAL ---------- */
+* {
+    box-sizing: border-box;
+}
+html,
+body {
+    padding: 0;
+    margin: 0;
+    font-size: var(--base-font-size);
+    font-family:
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        Segoe UI,
+        Roboto,
+        Helvetica,
+        Arial,
+        Apple Color Emoji,
+        Segoe UI Emoji;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+}
+.wrap {
+    max-width: var(--wrap-max);
+    padding-inline: var(--gutter);
+    margin-inline: auto;
+}
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+code,
+pre {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+}
+
+/* ---------- HEADER / FOOTER ---------- */
+.site-header,
+.site-footer {
+    border-bottom: 0.08em solid var(--border);
+    background: var(--bg);
+}
+.site-footer {
+    border-top: 0.08em solid var(--border);
+    border-bottom: 0;
+}
+.site-title {
+    font-size: var(--fs-4);
+    margin: 0.8em 0 0.1em;
+}
+.site-title a {
+    color: inherit;
+}
+.site-subtitle {
+    color: var(--muted);
+    margin: 0 0 1em;
+    font-size: var(--fs-0);
+}
+
+.site-nav {
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+    margin-bottom: 1.2em;
+}
+.site-nav a {
+    padding: 0.4em 0.7em;
+    border: 0.08em solid var(--border);
+    border-radius: var(--radius);
+}
+.site-nav a:hover {
+    background: var(--card);
+    text-decoration: none;
+}
+
+/* ---------- LISTING ---------- */
+.category {
+    margin: 2em 0;
+}
+.category-title {
+    font-size: var(--fs-3);
+    margin: 0 0 0.6em;
+}
+
+.project-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20em, 1fr));
+    gap: 1em;
+}
+.project-card {
+    border: 0.08em solid var(--border);
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 1em;
+    box-shadow: var(--shadow);
+}
+.project-title {
+    margin: 0 0 0.2em;
+    font-size: var(--fs-2);
+}
+.project-blurb {
+    margin: 0 0 0.6em;
+    color: var(--muted);
+}
+.project-meta {
+    margin: 0;
+    font-size: var(--fs-0);
+    color: var(--muted);
+}
+.project-link {
+    font-weight: 600;
+}
+
+/* ---------- PROJECT PAGE ---------- */
+.project {
+    margin: 2em 0;
+}
+.project-header {
+    margin-bottom: 1em;
+}
+.project-name {
+    font-size: var(--fs-3);
+    margin: 0 0 0.2em;
+}
+.project-summary {
+    color: var(--muted);
+}
+.project-section {
+    margin: 1.4em 0;
+}
+.project-section h3 {
+    font-size: var(--fs-2);
+    margin: 0 0 0.4em;
+}
+.note {
+    font-size: var(--fs-0);
+    color: var(--muted);
+    border-left: 0.2em solid var(--border);
+    padding-left: 0.8em;
+}
+
+/* ---------- UTIL ---------- */
+.hidden {
+    display: none !important;
+}
